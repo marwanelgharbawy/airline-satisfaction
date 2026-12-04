@@ -1,0 +1,1 @@
+{"trial": 24, "widths": [256, 128, 64, 32], "dropout": 0.3, "batch": 256, "lr": 0.005, "bn": true}
